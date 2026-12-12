@@ -1,0 +1,1070 @@
+================================================================
+A. Explicit expansions n=2
+================================================================
+Pascal matrix L(h): Matrix([[1, 0], [-h, 1]])
+Hankel Leibniz terms:
+(1, 2): m0*m2
+(2, 1): -m1**2
+tau = m0*m2 - m1**2
+PASS | bare expansion
+Bordered Leibniz terms:
+(1, 2, 3): a*m0*m2
+(1, 3, 2): -m0*u1*v1
+(2, 1, 3): -a*m1**2
+(2, 3, 1): m1*u1*v0
+(3, 1, 2): m1*u0*v1
+(3, 2, 1): -m2*u0*v0
+Bordered polynomial = a*m0*m2 - a*m1**2 - m0*u1*v1 + m1*u0*v1 + m1*u1*v0 - m2*u0*v0
+coefficient v0 u0: -m2
+coefficient v0 u1: m1
+coefficient v1 u0: m1
+coefficient v1 u1: -m0
+PASS | border cofactors
+PASS | direct bordered determinant
+PASS | border at a=0
+
+================================================================
+A. Explicit expansions n=3
+================================================================
+Pascal matrix L(h): Matrix([[1, 0, 0], [-h, 1, 0], [h**2, -2*h, 1]])
+Hankel Leibniz terms:
+(1, 2, 3): m0*m2*m4
+(1, 3, 2): -m0*m3**2
+(2, 1, 3): -m1**2*m4
+(2, 3, 1): m1*m2*m3
+(3, 1, 2): m1*m2*m3
+(3, 2, 1): -m2**3
+tau = m0*m2*m4 - m0*m3**2 - m1**2*m4 + 2*m1*m2*m3 - m2**3
+PASS | bare expansion
+Bordered Leibniz terms:
+(1, 2, 3, 4): a*m0*m2*m4
+(1, 2, 4, 3): -m0*m2*u2*v2
+(1, 3, 2, 4): -a*m0*m3**2
+(1, 3, 4, 2): m0*m3*u2*v1
+(1, 4, 2, 3): m0*m3*u1*v2
+(1, 4, 3, 2): -m0*m4*u1*v1
+(2, 1, 3, 4): -a*m1**2*m4
+(2, 1, 4, 3): m1**2*u2*v2
+(2, 3, 1, 4): a*m1*m2*m3
+(2, 3, 4, 1): -m1*m3*u2*v0
+(2, 4, 1, 3): -m1*m2*u1*v2
+(2, 4, 3, 1): m1*m4*u1*v0
+(3, 1, 2, 4): a*m1*m2*m3
+(3, 1, 4, 2): -m1*m2*u2*v1
+(3, 2, 1, 4): -a*m2**3
+(3, 2, 4, 1): m2**2*u2*v0
+(3, 4, 1, 2): m2**2*u1*v1
+(3, 4, 2, 1): -m2*m3*u1*v0
+(4, 1, 2, 3): -m1*m3*u0*v2
+(4, 1, 3, 2): m1*m4*u0*v1
+(4, 2, 1, 3): m2**2*u0*v2
+(4, 2, 3, 1): -m2*m4*u0*v0
+(4, 3, 1, 2): -m2*m3*u0*v1
+(4, 3, 2, 1): m3**2*u0*v0
+Bordered polynomial = a*m0*m2*m4 - a*m0*m3**2 - a*m1**2*m4 + 2*a*m1*m2*m3 - a*m2**3 - m0*m2*u2*v2 + m0*m3*u1*v2 + m0*m3*u2*v1 - m0*m4*u1*v1 + m1**2*u2*v2 - m1*m2*u1*v2 - m1*m2*u2*v1 - m1*m3*u0*v2 - m1*m3*u2*v0 + m1*m4*u0*v1 + m1*m4*u1*v0 + m2**2*u0*v2 + m2**2*u1*v1 + m2**2*u2*v0 - m2*m3*u0*v1 - m2*m3*u1*v0 - m2*m4*u0*v0 + m3**2*u0*v0
+coefficient v0 u0: -m2*m4 + m3**2
+coefficient v0 u1: m1*m4 - m2*m3
+coefficient v0 u2: -m1*m3 + m2**2
+coefficient v1 u0: m1*m4 - m2*m3
+coefficient v1 u1: -m0*m4 + m2**2
+coefficient v1 u2: m0*m3 - m1*m2
+coefficient v2 u0: -m1*m3 + m2**2
+coefficient v2 u1: m0*m3 - m1*m2
+coefficient v2 u2: -m0*m2 + m1**2
+PASS | border cofactors
+PASS | direct bordered determinant
+PASS | border at a=0
+
+================================================================
+A. Explicit expansions n=4
+================================================================
+Pascal matrix L(h): Matrix([[1, 0, 0, 0], [-h, 1, 0, 0], [h**2, -2*h, 1, 0], [-h**3, 3*h**2, -3*h, 1]])
+Hankel Leibniz terms:
+(1, 2, 3, 4): m0*m2*m4*m6
+(1, 2, 4, 3): -m0*m2*m5**2
+(1, 3, 2, 4): -m0*m3**2*m6
+(1, 3, 4, 2): m0*m3*m4*m5
+(1, 4, 2, 3): m0*m3*m4*m5
+(1, 4, 3, 2): -m0*m4**3
+(2, 1, 3, 4): -m1**2*m4*m6
+(2, 1, 4, 3): m1**2*m5**2
+(2, 3, 1, 4): m1*m2*m3*m6
+(2, 3, 4, 1): -m1*m3**2*m5
+(2, 4, 1, 3): -m1*m2*m4*m5
+(2, 4, 3, 1): m1*m3*m4**2
+(3, 1, 2, 4): m1*m2*m3*m6
+(3, 1, 4, 2): -m1*m2*m4*m5
+(3, 2, 1, 4): -m2**3*m6
+(3, 2, 4, 1): m2**2*m3*m5
+(3, 4, 1, 2): m2**2*m4**2
+(3, 4, 2, 1): -m2*m3**2*m4
+(4, 1, 2, 3): -m1*m3**2*m5
+(4, 1, 3, 2): m1*m3*m4**2
+(4, 2, 1, 3): m2**2*m3*m5
+(4, 2, 3, 1): -m2*m3**2*m4
+(4, 3, 1, 2): -m2*m3**2*m4
+(4, 3, 2, 1): m3**4
+tau = m0*m2*m4*m6 - m0*m2*m5**2 - m0*m3**2*m6 + 2*m0*m3*m4*m5 - m0*m4**3 - m1**2*m4*m6 + m1**2*m5**2 + 2*m1*m2*m3*m6 - 2*m1*m2*m4*m5 - 2*m1*m3**2*m5 + 2*m1*m3*m4**2 - m2**3*m6 + 2*m2**2*m3*m5 + m2**2*m4**2 - 3*m2*m3**2*m4 + m3**4
+PASS | bare expansion
+Bordered Leibniz terms:
+(1, 2, 3, 4, 5): a*m0*m2*m4*m6
+(1, 2, 3, 5, 4): -m0*m2*m4*u3*v3
+(1, 2, 4, 3, 5): -a*m0*m2*m5**2
+(1, 2, 4, 5, 3): m0*m2*m5*u3*v2
+(1, 2, 5, 3, 4): m0*m2*m5*u2*v3
+(1, 2, 5, 4, 3): -m0*m2*m6*u2*v2
+(1, 3, 2, 4, 5): -a*m0*m3**2*m6
+(1, 3, 2, 5, 4): m0*m3**2*u3*v3
+(1, 3, 4, 2, 5): a*m0*m3*m4*m5
+(1, 3, 4, 5, 2): -m0*m3*m5*u3*v1
+(1, 3, 5, 2, 4): -m0*m3*m4*u2*v3
+(1, 3, 5, 4, 2): m0*m3*m6*u2*v1
+(1, 4, 2, 3, 5): a*m0*m3*m4*m5
+(1, 4, 2, 5, 3): -m0*m3*m4*u3*v2
+(1, 4, 3, 2, 5): -a*m0*m4**3
+(1, 4, 3, 5, 2): m0*m4**2*u3*v1
+(1, 4, 5, 2, 3): m0*m4**2*u2*v2
+(1, 4, 5, 3, 2): -m0*m4*m5*u2*v1
+(1, 5, 2, 3, 4): -m0*m3*m5*u1*v3
+(1, 5, 2, 4, 3): m0*m3*m6*u1*v2
+(1, 5, 3, 2, 4): m0*m4**2*u1*v3
+(1, 5, 3, 4, 2): -m0*m4*m6*u1*v1
+(1, 5, 4, 2, 3): -m0*m4*m5*u1*v2
+(1, 5, 4, 3, 2): m0*m5**2*u1*v1
+(2, 1, 3, 4, 5): -a*m1**2*m4*m6
+(2, 1, 3, 5, 4): m1**2*m4*u3*v3
+(2, 1, 4, 3, 5): a*m1**2*m5**2
+(2, 1, 4, 5, 3): -m1**2*m5*u3*v2
+(2, 1, 5, 3, 4): -m1**2*m5*u2*v3
+(2, 1, 5, 4, 3): m1**2*m6*u2*v2
+(2, 3, 1, 4, 5): a*m1*m2*m3*m6
+(2, 3, 1, 5, 4): -m1*m2*m3*u3*v3
+(2, 3, 4, 1, 5): -a*m1*m3**2*m5
+(2, 3, 4, 5, 1): m1*m3*m5*u3*v0
+(2, 3, 5, 1, 4): m1*m3**2*u2*v3
+(2, 3, 5, 4, 1): -m1*m3*m6*u2*v0
+(2, 4, 1, 3, 5): -a*m1*m2*m4*m5
+(2, 4, 1, 5, 3): m1*m2*m4*u3*v2
+(2, 4, 3, 1, 5): a*m1*m3*m4**2
+(2, 4, 3, 5, 1): -m1*m4**2*u3*v0
+(2, 4, 5, 1, 3): -m1*m3*m4*u2*v2
+(2, 4, 5, 3, 1): m1*m4*m5*u2*v0
+(2, 5, 1, 3, 4): m1*m2*m5*u1*v3
+(2, 5, 1, 4, 3): -m1*m2*m6*u1*v2
+(2, 5, 3, 1, 4): -m1*m3*m4*u1*v3
+(2, 5, 3, 4, 1): m1*m4*m6*u1*v0
+(2, 5, 4, 1, 3): m1*m3*m5*u1*v2
+(2, 5, 4, 3, 1): -m1*m5**2*u1*v0
+(3, 1, 2, 4, 5): a*m1*m2*m3*m6
+(3, 1, 2, 5, 4): -m1*m2*m3*u3*v3
+(3, 1, 4, 2, 5): -a*m1*m2*m4*m5
+(3, 1, 4, 5, 2): m1*m2*m5*u3*v1
+(3, 1, 5, 2, 4): m1*m2*m4*u2*v3
+(3, 1, 5, 4, 2): -m1*m2*m6*u2*v1
+(3, 2, 1, 4, 5): -a*m2**3*m6
+(3, 2, 1, 5, 4): m2**3*u3*v3
+(3, 2, 4, 1, 5): a*m2**2*m3*m5
+(3, 2, 4, 5, 1): -m2**2*m5*u3*v0
+(3, 2, 5, 1, 4): -m2**2*m3*u2*v3
+(3, 2, 5, 4, 1): m2**2*m6*u2*v0
+(3, 4, 1, 2, 5): a*m2**2*m4**2
+(3, 4, 1, 5, 2): -m2**2*m4*u3*v1
+(3, 4, 2, 1, 5): -a*m2*m3**2*m4
+(3, 4, 2, 5, 1): m2*m3*m4*u3*v0
+(3, 4, 5, 1, 2): m2*m3*m4*u2*v1
+(3, 4, 5, 2, 1): -m2*m4**2*u2*v0
+(3, 5, 1, 2, 4): -m2**2*m4*u1*v3
+(3, 5, 1, 4, 2): m2**2*m6*u1*v1
+(3, 5, 2, 1, 4): m2*m3**2*u1*v3
+(3, 5, 2, 4, 1): -m2*m3*m6*u1*v0
+(3, 5, 4, 1, 2): -m2*m3*m5*u1*v1
+(3, 5, 4, 2, 1): m2*m4*m5*u1*v0
+(4, 1, 2, 3, 5): -a*m1*m3**2*m5
+(4, 1, 2, 5, 3): m1*m3**2*u3*v2
+(4, 1, 3, 2, 5): a*m1*m3*m4**2
+(4, 1, 3, 5, 2): -m1*m3*m4*u3*v1
+(4, 1, 5, 2, 3): -m1*m3*m4*u2*v2
+(4, 1, 5, 3, 2): m1*m3*m5*u2*v1
+(4, 2, 1, 3, 5): a*m2**2*m3*m5
+(4, 2, 1, 5, 3): -m2**2*m3*u3*v2
+(4, 2, 3, 1, 5): -a*m2*m3**2*m4
+(4, 2, 3, 5, 1): m2*m3*m4*u3*v0
+(4, 2, 5, 1, 3): m2*m3**2*u2*v2
+(4, 2, 5, 3, 1): -m2*m3*m5*u2*v0
+(4, 3, 1, 2, 5): -a*m2*m3**2*m4
+(4, 3, 1, 5, 2): m2*m3**2*u3*v1
+(4, 3, 2, 1, 5): a*m3**4
+(4, 3, 2, 5, 1): -m3**3*u3*v0
+(4, 3, 5, 1, 2): -m3**3*u2*v1
+(4, 3, 5, 2, 1): m3**2*m4*u2*v0
+(4, 5, 1, 2, 3): m2*m3*m4*u1*v2
+(4, 5, 1, 3, 2): -m2*m3*m5*u1*v1
+(4, 5, 2, 1, 3): -m3**3*u1*v2
+(4, 5, 2, 3, 1): m3**2*m5*u1*v0
+(4, 5, 3, 1, 2): m3**2*m4*u1*v1
+(4, 5, 3, 2, 1): -m3*m4**2*u1*v0
+(5, 1, 2, 3, 4): m1*m3*m5*u0*v3
+(5, 1, 2, 4, 3): -m1*m3*m6*u0*v2
+(5, 1, 3, 2, 4): -m1*m4**2*u0*v3
+(5, 1, 3, 4, 2): m1*m4*m6*u0*v1
+(5, 1, 4, 2, 3): m1*m4*m5*u0*v2
+(5, 1, 4, 3, 2): -m1*m5**2*u0*v1
+(5, 2, 1, 3, 4): -m2**2*m5*u0*v3
+(5, 2, 1, 4, 3): m2**2*m6*u0*v2
+(5, 2, 3, 1, 4): m2*m3*m4*u0*v3
+(5, 2, 3, 4, 1): -m2*m4*m6*u0*v0
+(5, 2, 4, 1, 3): -m2*m3*m5*u0*v2
+(5, 2, 4, 3, 1): m2*m5**2*u0*v0
+(5, 3, 1, 2, 4): m2*m3*m4*u0*v3
+(5, 3, 1, 4, 2): -m2*m3*m6*u0*v1
+(5, 3, 2, 1, 4): -m3**3*u0*v3
+(5, 3, 2, 4, 1): m3**2*m6*u0*v0
+(5, 3, 4, 1, 2): m3**2*m5*u0*v1
+(5, 3, 4, 2, 1): -m3*m4*m5*u0*v0
+(5, 4, 1, 2, 3): -m2*m4**2*u0*v2
+(5, 4, 1, 3, 2): m2*m4*m5*u0*v1
+(5, 4, 2, 1, 3): m3**2*m4*u0*v2
+(5, 4, 2, 3, 1): -m3*m4*m5*u0*v0
+(5, 4, 3, 1, 2): -m3*m4**2*u0*v1
+(5, 4, 3, 2, 1): m4**3*u0*v0
+Bordered polynomial = a*m0*m2*m4*m6 - a*m0*m2*m5**2 - a*m0*m3**2*m6 + 2*a*m0*m3*m4*m5 - a*m0*m4**3 - a*m1**2*m4*m6 + a*m1**2*m5**2 + 2*a*m1*m2*m3*m6 - 2*a*m1*m2*m4*m5 - 2*a*m1*m3**2*m5 + 2*a*m1*m3*m4**2 - a*m2**3*m6 + 2*a*m2**2*m3*m5 + a*m2**2*m4**2 - 3*a*m2*m3**2*m4 + a*m3**4 - m0*m2*m4*u3*v3 + m0*m2*m5*u2*v3 + m0*m2*m5*u3*v2 - m0*m2*m6*u2*v2 + m0*m3**2*u3*v3 - m0*m3*m4*u2*v3 - m0*m3*m4*u3*v2 - m0*m3*m5*u1*v3 - m0*m3*m5*u3*v1 + m0*m3*m6*u1*v2 + m0*m3*m6*u2*v1 + m0*m4**2*u1*v3 + m0*m4**2*u2*v2 + m0*m4**2*u3*v1 - m0*m4*m5*u1*v2 - m0*m4*m5*u2*v1 - m0*m4*m6*u1*v1 + m0*m5**2*u1*v1 + m1**2*m4*u3*v3 - m1**2*m5*u2*v3 - m1**2*m5*u3*v2 + m1**2*m6*u2*v2 - 2*m1*m2*m3*u3*v3 + m1*m2*m4*u2*v3 + m1*m2*m4*u3*v2 + m1*m2*m5*u1*v3 + m1*m2*m5*u3*v1 - m1*m2*m6*u1*v2 - m1*m2*m6*u2*v1 + m1*m3**2*u2*v3 + m1*m3**2*u3*v2 - m1*m3*m4*u1*v3 - 2*m1*m3*m4*u2*v2 - m1*m3*m4*u3*v1 + m1*m3*m5*u0*v3 + m1*m3*m5*u1*v2 + m1*m3*m5*u2*v1 + m1*m3*m5*u3*v0 - m1*m3*m6*u0*v2 - m1*m3*m6*u2*v0 - m1*m4**2*u0*v3 - m1*m4**2*u3*v0 + m1*m4*m5*u0*v2 + m1*m4*m5*u2*v0 + m1*m4*m6*u0*v1 + m1*m4*m6*u1*v0 - m1*m5**2*u0*v1 - m1*m5**2*u1*v0 + m2**3*u3*v3 - m2**2*m3*u2*v3 - m2**2*m3*u3*v2 - m2**2*m4*u1*v3 - m2**2*m4*u3*v1 - m2**2*m5*u0*v3 - m2**2*m5*u3*v0 + m2**2*m6*u0*v2 + m2**2*m6*u1*v1 + m2**2*m6*u2*v0 + m2*m3**2*u1*v3 + m2*m3**2*u2*v2 + m2*m3**2*u3*v1 + 2*m2*m3*m4*u0*v3 + m2*m3*m4*u1*v2 + m2*m3*m4*u2*v1 + 2*m2*m3*m4*u3*v0 - m2*m3*m5*u0*v2 - 2*m2*m3*m5*u1*v1 - m2*m3*m5*u2*v0 - m2*m3*m6*u0*v1 - m2*m3*m6*u1*v0 - m2*m4**2*u0*v2 - m2*m4**2*u2*v0 + m2*m4*m5*u0*v1 + m2*m4*m5*u1*v0 - m2*m4*m6*u0*v0 + m2*m5**2*u0*v0 - m3**3*u0*v3 - m3**3*u1*v2 - m3**3*u2*v1 - m3**3*u3*v0 + m3**2*m4*u0*v2 + m3**2*m4*u1*v1 + m3**2*m4*u2*v0 + m3**2*m5*u0*v1 + m3**2*m5*u1*v0 + m3**2*m6*u0*v0 - m3*m4**2*u0*v1 - m3*m4**2*u1*v0 - 2*m3*m4*m5*u0*v0 + m4**3*u0*v0
+coefficient v0 u0: -m2*m4*m6 + m2*m5**2 + m3**2*m6 - 2*m3*m4*m5 + m4**3
+coefficient v0 u1: m1*m4*m6 - m1*m5**2 - m2*m3*m6 + m2*m4*m5 + m3**2*m5 - m3*m4**2
+coefficient v0 u2: -m1*m3*m6 + m1*m4*m5 + m2**2*m6 - m2*m3*m5 - m2*m4**2 + m3**2*m4
+coefficient v0 u3: m1*m3*m5 - m1*m4**2 - m2**2*m5 + 2*m2*m3*m4 - m3**3
+coefficient v1 u0: m1*m4*m6 - m1*m5**2 - m2*m3*m6 + m2*m4*m5 + m3**2*m5 - m3*m4**2
+coefficient v1 u1: -m0*m4*m6 + m0*m5**2 + m2**2*m6 - 2*m2*m3*m5 + m3**2*m4
+coefficient v1 u2: m0*m3*m6 - m0*m4*m5 - m1*m2*m6 + m1*m3*m5 + m2*m3*m4 - m3**3
+coefficient v1 u3: -m0*m3*m5 + m0*m4**2 + m1*m2*m5 - m1*m3*m4 - m2**2*m4 + m2*m3**2
+coefficient v2 u0: -m1*m3*m6 + m1*m4*m5 + m2**2*m6 - m2*m3*m5 - m2*m4**2 + m3**2*m4
+coefficient v2 u1: m0*m3*m6 - m0*m4*m5 - m1*m2*m6 + m1*m3*m5 + m2*m3*m4 - m3**3
+coefficient v2 u2: -m0*m2*m6 + m0*m4**2 + m1**2*m6 - 2*m1*m3*m4 + m2*m3**2
+coefficient v2 u3: m0*m2*m5 - m0*m3*m4 - m1**2*m5 + m1*m2*m4 + m1*m3**2 - m2**2*m3
+coefficient v3 u0: m1*m3*m5 - m1*m4**2 - m2**2*m5 + 2*m2*m3*m4 - m3**3
+coefficient v3 u1: -m0*m3*m5 + m0*m4**2 + m1*m2*m5 - m1*m3*m4 - m2**2*m4 + m2*m3**2
+coefficient v3 u2: m0*m2*m5 - m0*m3*m4 - m1**2*m5 + m1*m2*m4 + m1*m3**2 - m2**2*m3
+coefficient v3 u3: -m0*m2*m4 + m0*m3**2 + m1**2*m4 - 2*m1*m2*m3 + m2**3
+PASS | border cofactors
+PASS | direct bordered determinant
+PASS | border at a=0
+
+================================================================
+B. Translated moments and endpoint derivatives
+================================================================
+Moments m0 through m6. For the endpoint derivatives, h(a)=a0^2+a1^2+a2^2.
+mu_0(h) = m0
+PASS | mu_0(h)
+mu_0(h) - sum_i gamma_i (a_i-h)^1/1 = 0
+PASS | mu_0(h) - sum_i gamma_i (a_i-h)^1/1
+d_h mu_0(h) = 0
+PASS | d_h mu_0(h)
+d_a0 mu_0(h(a)) - chain rule = 0
+PASS | d_a0 mu_0(h(a)) - chain rule
+d_a1 mu_0(h(a)) - chain rule = 0
+PASS | d_a1 mu_0(h(a)) - chain rule
+d_a2 mu_0(h(a)) - chain rule = 0
+PASS | d_a2 mu_0(h(a)) - chain rule
+mu_1(h) = -h*m0 + m1
+PASS | mu_1(h)
+mu_1(h) - sum_i gamma_i (a_i-h)^2/2 = 0
+PASS | mu_1(h) - sum_i gamma_i (a_i-h)^2/2
+d_h mu_1(h) + 1 mu_0(h) = 0
+PASS | d_h mu_1(h) + 1 mu_0(h)
+d_a0 mu_1(h(a)) - chain rule = 0
+PASS | d_a0 mu_1(h(a)) - chain rule
+d_a1 mu_1(h(a)) - chain rule = 0
+PASS | d_a1 mu_1(h(a)) - chain rule
+d_a2 mu_1(h(a)) - chain rule = 0
+PASS | d_a2 mu_1(h(a)) - chain rule
+mu_2(h) = h**2*m0 - 2*h*m1 + m2
+PASS | mu_2(h)
+mu_2(h) - sum_i gamma_i (a_i-h)^3/3 = 0
+PASS | mu_2(h) - sum_i gamma_i (a_i-h)^3/3
+d_h mu_2(h) + 2 mu_1(h) = 0
+PASS | d_h mu_2(h) + 2 mu_1(h)
+d_a0 mu_2(h(a)) - chain rule = 0
+PASS | d_a0 mu_2(h(a)) - chain rule
+d_a1 mu_2(h(a)) - chain rule = 0
+PASS | d_a1 mu_2(h(a)) - chain rule
+d_a2 mu_2(h(a)) - chain rule = 0
+PASS | d_a2 mu_2(h(a)) - chain rule
+mu_3(h) = -h**3*m0 + 3*h**2*m1 - 3*h*m2 + m3
+PASS | mu_3(h)
+mu_3(h) - sum_i gamma_i (a_i-h)^4/4 = 0
+PASS | mu_3(h) - sum_i gamma_i (a_i-h)^4/4
+d_h mu_3(h) + 3 mu_2(h) = 0
+PASS | d_h mu_3(h) + 3 mu_2(h)
+d_a0 mu_3(h(a)) - chain rule = 0
+PASS | d_a0 mu_3(h(a)) - chain rule
+d_a1 mu_3(h(a)) - chain rule = 0
+PASS | d_a1 mu_3(h(a)) - chain rule
+d_a2 mu_3(h(a)) - chain rule = 0
+PASS | d_a2 mu_3(h(a)) - chain rule
+mu_4(h) = h**4*m0 - 4*h**3*m1 + 6*h**2*m2 - 4*h*m3 + m4
+PASS | mu_4(h)
+mu_4(h) - sum_i gamma_i (a_i-h)^5/5 = 0
+PASS | mu_4(h) - sum_i gamma_i (a_i-h)^5/5
+d_h mu_4(h) + 4 mu_3(h) = 0
+PASS | d_h mu_4(h) + 4 mu_3(h)
+d_a0 mu_4(h(a)) - chain rule = 0
+PASS | d_a0 mu_4(h(a)) - chain rule
+d_a1 mu_4(h(a)) - chain rule = 0
+PASS | d_a1 mu_4(h(a)) - chain rule
+d_a2 mu_4(h(a)) - chain rule = 0
+PASS | d_a2 mu_4(h(a)) - chain rule
+mu_5(h) = -h**5*m0 + 5*h**4*m1 - 10*h**3*m2 + 10*h**2*m3 - 5*h*m4 + m5
+PASS | mu_5(h)
+mu_5(h) - sum_i gamma_i (a_i-h)^6/6 = 0
+PASS | mu_5(h) - sum_i gamma_i (a_i-h)^6/6
+d_h mu_5(h) + 5 mu_4(h) = 0
+PASS | d_h mu_5(h) + 5 mu_4(h)
+d_a0 mu_5(h(a)) - chain rule = 0
+PASS | d_a0 mu_5(h(a)) - chain rule
+d_a1 mu_5(h(a)) - chain rule = 0
+PASS | d_a1 mu_5(h(a)) - chain rule
+d_a2 mu_5(h(a)) - chain rule = 0
+PASS | d_a2 mu_5(h(a)) - chain rule
+mu_6(h) = h**6*m0 - 6*h**5*m1 + 15*h**4*m2 - 20*h**3*m3 + 15*h**2*m4 - 6*h*m5 + m6
+PASS | mu_6(h)
+mu_6(h) - sum_i gamma_i (a_i-h)^7/7 = 0
+PASS | mu_6(h) - sum_i gamma_i (a_i-h)^7/7
+d_h mu_6(h) + 6 mu_5(h) = 0
+PASS | d_h mu_6(h) + 6 mu_5(h)
+d_a0 mu_6(h(a)) - chain rule = 0
+PASS | d_a0 mu_6(h(a)) - chain rule
+d_a1 mu_6(h(a)) - chain rule = 0
+PASS | d_a1 mu_6(h(a)) - chain rule
+d_a2 mu_6(h(a)) - chain rule = 0
+PASS | d_a2 mu_6(h(a)) - chain rule
+
+================================================================
+C. Translation of the bordered Hankel matrix
+================================================================
+n=2,3,4. L_n acts on the Hankel block and both borders. Matrix indices start at zero.
+L_2 F_0 - F_h = Matrix([[0], [0]])
+PASS | L_2 F_0 - F_h
+Bord_2(h) - diag(L_2,1) Bord_2(0) diag(L_2,1)^T = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | Bord_2(h) - diag(L_2,1) Bord_2(0) diag(L_2,1)^T
+det(L_2) = 1
+PASS | det(L_2)
+[n=2] restored Hankel entry (0,0) = m0
+PASS | [n=2] restored Hankel entry (0,0)
+[n=2] restored Hankel entry (0,1) = m1
+PASS | [n=2] restored Hankel entry (0,1)
+[n=2] restored Hankel entry (1,0) = m1
+PASS | [n=2] restored Hankel entry (1,0)
+[n=2] restored Hankel entry (1,1) = m2
+PASS | [n=2] restored Hankel entry (1,1)
+L_3 F_0 - F_h = Matrix([[0], [0], [0]])
+PASS | L_3 F_0 - F_h
+Bord_3(h) - diag(L_3,1) Bord_3(0) diag(L_3,1)^T = Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+PASS | Bord_3(h) - diag(L_3,1) Bord_3(0) diag(L_3,1)^T
+det(L_3) = 1
+PASS | det(L_3)
+[n=3] restored Hankel entry (0,0) = m0
+PASS | [n=3] restored Hankel entry (0,0)
+[n=3] restored Hankel entry (0,1) = m1
+PASS | [n=3] restored Hankel entry (0,1)
+[n=3] restored Hankel entry (0,2) = m2
+PASS | [n=3] restored Hankel entry (0,2)
+[n=3] restored Hankel entry (1,0) = m1
+PASS | [n=3] restored Hankel entry (1,0)
+[n=3] restored Hankel entry (1,1) = m2
+PASS | [n=3] restored Hankel entry (1,1)
+[n=3] restored Hankel entry (1,2) = m3
+PASS | [n=3] restored Hankel entry (1,2)
+[n=3] restored Hankel entry (2,0) = m2
+PASS | [n=3] restored Hankel entry (2,0)
+[n=3] restored Hankel entry (2,1) = m3
+PASS | [n=3] restored Hankel entry (2,1)
+[n=3] restored Hankel entry (2,2) = m4
+PASS | [n=3] restored Hankel entry (2,2)
+L_4 F_0 - F_h = Matrix([[0], [0], [0], [0]])
+PASS | L_4 F_0 - F_h
+Bord_4(h) - diag(L_4,1) Bord_4(0) diag(L_4,1)^T = Matrix([[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]])
+PASS | Bord_4(h) - diag(L_4,1) Bord_4(0) diag(L_4,1)^T
+det(L_4) = 1
+PASS | det(L_4)
+[n=4] restored Hankel entry (0,0) = m0
+PASS | [n=4] restored Hankel entry (0,0)
+[n=4] restored Hankel entry (0,1) = m1
+PASS | [n=4] restored Hankel entry (0,1)
+[n=4] restored Hankel entry (0,2) = m2
+PASS | [n=4] restored Hankel entry (0,2)
+[n=4] restored Hankel entry (0,3) = m3
+PASS | [n=4] restored Hankel entry (0,3)
+[n=4] restored Hankel entry (1,0) = m1
+PASS | [n=4] restored Hankel entry (1,0)
+[n=4] restored Hankel entry (1,1) = m2
+PASS | [n=4] restored Hankel entry (1,1)
+[n=4] restored Hankel entry (1,2) = m3
+PASS | [n=4] restored Hankel entry (1,2)
+[n=4] restored Hankel entry (1,3) = m4
+PASS | [n=4] restored Hankel entry (1,3)
+[n=4] restored Hankel entry (2,0) = m2
+PASS | [n=4] restored Hankel entry (2,0)
+[n=4] restored Hankel entry (2,1) = m3
+PASS | [n=4] restored Hankel entry (2,1)
+[n=4] restored Hankel entry (2,2) = m4
+PASS | [n=4] restored Hankel entry (2,2)
+[n=4] restored Hankel entry (2,3) = m5
+PASS | [n=4] restored Hankel entry (2,3)
+[n=4] restored Hankel entry (3,0) = m3
+PASS | [n=4] restored Hankel entry (3,0)
+[n=4] restored Hankel entry (3,1) = m4
+PASS | [n=4] restored Hankel entry (3,1)
+[n=4] restored Hankel entry (3,2) = m5
+PASS | [n=4] restored Hankel entry (3,2)
+[n=4] restored Hankel entry (3,3) = m6
+PASS | [n=4] restored Hankel entry (3,3)
+[h^1] (B_0)_(3,3) = 0
+PASS | [h^1] (B_0)_(3,3)
+[h^2] (B_0)_(3,3) = 0
+PASS | [h^2] (B_0)_(3,3)
+[h^3] (B_0)_(3,3) = 0
+PASS | [h^3] (B_0)_(3,3)
+[h^4] (B_0)_(3,3) = 0
+PASS | [h^4] (B_0)_(3,3)
+[h^5] (B_0)_(3,3) = 0
+PASS | [h^5] (B_0)_(3,3)
+[h^6] (B_0)_(3,3) = 0
+PASS | [h^6] (B_0)_(3,3)
+(B_0)_(3,3) = m6
+PASS | (B_0)_(3,3)
+
+================================================================
+D. Adjacent Hankel minors and cofactor expansions
+================================================================
+Delta_n^(r) uses entries m_(i+j+r) for n=2,3,4. The integral column F uses h=1.
+Delta_2^(0) = m0*m2 - m1**2
+PASS | Delta_2^(0)
+Delta_1^(0) Delta_1^(2) - (Delta_1^(1))^2 = m0*m2 - m1**2
+PASS | Delta_1^(0) Delta_1^(2) - (Delta_1^(1))^2
+Delta_3^(0) = m0*m2*m4 - m0*m3**2 - m1**2*m4 + 2*m1*m2*m3 - m2**3
+PASS | Delta_3^(0)
+Delta_2^(0) Delta_2^(2) - (Delta_2^(1))^2 = m0*m2**2*m4 - m0*m2*m3**2 - m1**2*m2*m4 + 2*m1*m2**2*m3 - m2**4
+PASS | Delta_2^(0) Delta_2^(2) - (Delta_2^(1))^2
+Delta_4^(0) = m0*m2*m4*m6 - m0*m2*m5**2 - m0*m3**2*m6 + 2*m0*m3*m4*m5 - m0*m4**3 - m1**2*m4*m6 + m1**2*m5**2 + 2*m1*m2*m3*m6 - 2*m1*m2*m4*m5 - 2*m1*m3**2*m5 + 2*m1*m3*m4**2 - m2**3*m6 + 2*m2**2*m3*m5 + m2**2*m4**2 - 3*m2*m3**2*m4 + m3**4
+PASS | Delta_4^(0)
+Delta_3^(0) Delta_3^(2) - (Delta_3^(1))^2 = m0*m2**2*m4**2*m6 - m0*m2**2*m4*m5**2 - 2*m0*m2*m3**2*m4*m6 + m0*m2*m3**2*m5**2 + 2*m0*m2*m3*m4**2*m5 - m0*m2*m4**4 + m0*m3**4*m6 - 2*m0*m3**3*m4*m5 + m0*m3**2*m4**3 - m1**2*m2*m4**2*m6 + m1**2*m2*m4*m5**2 + m1**2*m3**2*m4*m6 - m1**2*m3**2*m5**2 + 2*m1*m2**2*m3*m4*m6 - 2*m1*m2**2*m4**2*m5 - 2*m1*m2*m3**3*m6 + 2*m1*m2*m3*m4**3 + 2*m1*m3**4*m5 - 2*m1*m3**3*m4**2 - m2**4*m4*m6 + m2**3*m3**2*m6 + 2*m2**3*m3*m4*m5 + m2**3*m4**3 - 2*m2**2*m3**3*m5 - 4*m2**2*m3**2*m4**2 + 4*m2*m3**4*m4 - m3**6
+PASS | Delta_3^(0) Delta_3^(2) - (Delta_3^(1))^2
+F_0 = z
+PASS | F_0
+F_1 = z**3/3 - z
+PASS | F_1
+F_2 = z**5/5 - 2*z**3/3 + z
+PASS | F_2
+F_3 = z**7/7 - 3*z**5/5 + z**3 - z
+PASS | F_3
+[F0] Q_3 = nu2*nu4 - nu3**2
+PASS | [F0] Q_3
+[F1] Q_3 = -nu1*nu4 + nu2*nu3
+PASS | [F1] Q_3
+[F2] Q_3 = nu1*nu3 - nu2**2
+PASS | [F2] Q_3
+Q_3(z) = F0*nu2*nu4 - F0*nu3**2 - F1*nu1*nu4 + F1*nu2*nu3 + F2*nu1*nu3 - F2*nu2**2
+PASS | Q_3(z)
+[F0] Q_4 = nu2*nu4*nu6 - nu2*nu5**2 - nu3**2*nu6 + 2*nu3*nu4*nu5 - nu4**3
+PASS | [F0] Q_4
+[F1] Q_4 = -nu1*nu4*nu6 + nu1*nu5**2 + nu2*nu3*nu6 - nu2*nu4*nu5 - nu3**2*nu5 + nu3*nu4**2
+PASS | [F1] Q_4
+[F2] Q_4 = nu1*nu3*nu6 - nu1*nu4*nu5 - nu2**2*nu6 + nu2*nu3*nu5 + nu2*nu4**2 - nu3**2*nu4
+PASS | [F2] Q_4
+[F3] Q_4 = -nu1*nu3*nu5 + nu1*nu4**2 + nu2**2*nu5 - 2*nu2*nu3*nu4 + nu3**3
+PASS | [F3] Q_4
+Q_4(z) = F0*nu2*nu4*nu6 - F0*nu2*nu5**2 - F0*nu3**2*nu6 + 2*F0*nu3*nu4*nu5 - F0*nu4**3 - F1*nu1*nu4*nu6 + F1*nu1*nu5**2 + F1*nu2*nu3*nu6 - F1*nu2*nu4*nu5 - F1*nu3**2*nu5 + F1*nu3*nu4**2 + F2*nu1*nu3*nu6 - F2*nu1*nu4*nu5 - F2*nu2**2*nu6 + F2*nu2*nu3*nu5 + F2*nu2*nu4**2 - F2*nu3**2*nu4 - F3*nu1*nu3*nu5 + F3*nu1*nu4**2 + F3*nu2**2*nu5 - 2*F3*nu2*nu3*nu4 + F3*nu3**3
+PASS | Q_4(z)
+
+================================================================
+E. Endpoint kernels and the Cosgrove-Dale equation
+================================================================
+Weight c on (0,t) and 1 on (t,1). Symbolic c for n=2, c=-1 for n=3.
+C=M^(-1), D=det(M), lambda=1-c, phi(u)=A_phi+B_phi*u.
+A=K(t,t), b0=K(0,t), b1=K(1,t), e=K(0,1). Primes denote t derivatives. H subscripts denote derivatives in eta=(1-t)/t.
+[n=2] P^T M + M P + B_phi M - endpoint sum = Matrix([[0, 0], [0, 0]])
+PASS | [n=2] P^T M + M P + B_phi M - endpoint sum
+[n=2] M' + lambda v(t) v(t)^T = Matrix([[0, 0], [0, 0]])
+PASS | [n=2] M' + lambda v(t) v(t)^T
+[n=2] C' + C M' C = Matrix([[0, 0], [0, 0]])
+PASS | [n=2] C' + C M' C
+[n=2] D'/D + lambda A = 0
+PASS | [n=2] D'/D + lambda A
+[n=2] A' + c b0^2 - b1^2 = 0
+PASS | [n=2] A' + c b0^2 - b1^2
+[n=2] A - ct b0^2 - (1-t)b1^2 = 0
+PASS | [n=2] A - ct b0^2 - (1-t)b1^2
+[n=2] c K(0,0) + H - n^2 = 0
+PASS | [n=2] c K(0,0) + H - n^2
+[n=2] K(0,0) - e^2 + lambda t b0^2 = 0
+PASS | [n=2] K(0,0) - e^2 + lambda t b0^2
+[n=2] (t b0)' - e b1 = 0
+PASS | [n=2] (t b0)' - e b1
+[n=2] (H_eta) - endpoint kernel product = 0
+PASS | [n=2] (H_eta) - endpoint kernel product
+[n=2] (eta H_eta - H) - endpoint kernel product = 0
+PASS | [n=2] (eta H_eta - H) - endpoint kernel product
+[n=2] (-n^2 + H - (1+eta) H_eta) - endpoint kernel product = 0
+PASS | [n=2] (-n^2 + H - (1+eta) H_eta) - endpoint kernel product
+[n=2] (H_etaeta) - endpoint kernel product = 0
+PASS | [n=2] (H_etaeta) - endpoint kernel product
+[n=2] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=2] Cosgrove-Dale equation, left minus right
+[n=2] M_D - t^(-1) L_* M L_*^T = Matrix([[0, 0], [0, 0]])
+PASS | [n=2] M_D - t^(-1) L_* M L_*^T
+[n=2] H - H_D = 0
+PASS | [n=2] H - H_D
+[n=3] P^T M + M P + B_phi M - endpoint sum = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | [n=3] P^T M + M P + B_phi M - endpoint sum
+[n=3] M' + lambda v(t) v(t)^T = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | [n=3] M' + lambda v(t) v(t)^T
+[n=3] C' + C M' C = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | [n=3] C' + C M' C
+[n=3] D'/D + lambda A = 0
+PASS | [n=3] D'/D + lambda A
+[n=3] A' + c b0^2 - b1^2 = 0
+PASS | [n=3] A' + c b0^2 - b1^2
+[n=3] A - ct b0^2 - (1-t)b1^2 = 0
+PASS | [n=3] A - ct b0^2 - (1-t)b1^2
+[n=3] c K(0,0) + H - n^2 = 0
+PASS | [n=3] c K(0,0) + H - n^2
+[n=3] K(0,0) - e^2 + lambda t b0^2 = 0
+PASS | [n=3] K(0,0) - e^2 + lambda t b0^2
+[n=3] (t b0)' - e b1 = 0
+PASS | [n=3] (t b0)' - e b1
+[n=3] (H_eta) - endpoint kernel product = 0
+PASS | [n=3] (H_eta) - endpoint kernel product
+[n=3] (eta H_eta - H) - endpoint kernel product = 0
+PASS | [n=3] (eta H_eta - H) - endpoint kernel product
+[n=3] (-n^2 + H - (1+eta) H_eta) - endpoint kernel product = 0
+PASS | [n=3] (-n^2 + H - (1+eta) H_eta) - endpoint kernel product
+[n=3] (H_etaeta) - endpoint kernel product = 0
+PASS | [n=3] (H_etaeta) - endpoint kernel product
+[n=3] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=3] Cosgrove-Dale equation, left minus right
+[n=3] M_D - t^(-1) L_* M L_*^T = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | [n=3] M_D - t^(-1) L_* M L_*^T
+[n=3] H - H_D = 0
+PASS | [n=3] H - H_D
+
+================================================================
+F. Kernel polynomial from the Taylor coefficients of H
+================================================================
+c=-1. Expand at t=0 through degree 3 for n=2 and degree 8 for n=3. Compare the interpolated P(t,u) with the adjugate formula.
+[n=2, b_0] beta_0^2 - f_0 = 0
+PASS | [n=2, b_0] beta_0^2 - f_0
+[n=2, b_1] beta_0^2 - f_0 = 0
+PASS | [n=2, b_1] beta_0^2 - f_0
+[n=2] T - Taylor polynomial of D(t)/D(0) through t^3 = 0
+PASS | [n=2] T - Taylor polynomial of D(t)/D(0) through t^3
+[n=2] [t^3] P = 4
+PASS | [n=2] [t^3] P
+[n=2] P(t,u) = 4*t**3 - 12*t**2*u + 12*t*u - 6*t - 6*u + 4
+PASS | [n=2] P(t,u)
+[n=3, b_0] beta_0^2 - f_0 = 0
+PASS | [n=3, b_0] beta_0^2 - f_0
+[n=3, b_1] beta_0^2 - f_0 = 0
+PASS | [n=3, b_1] beta_0^2 - f_0
+||L_0||^2 = 1
+PASS | ||L_0||^2
+||L_1||^2 = 1/3
+PASS | ||L_1||^2
+||L_2||^2 = 1/5
+PASS | ||L_2||^2
+[n=3] T - Taylor polynomial of D(t)/D(0) through t^8 = 0
+PASS | [n=3] T - Taylor polynomial of D(t)/D(0) through t^8
+[n=3] [t^8] P = 12
+PASS | [n=3] [t^8] P
+[n=3] P(t,u) = 12*t**8 - 96*t**7*u + 120*t**6*u**2 + 216*t**6*u - 108*t**6 - 360*t**5*u**2 - 288*t**5*u + 312*t**5 + 900*t**4*u**2 - 120*t**4*u - 360*t**4 - 1200*t**3*u**2 + 720*t**3*u + 144*t**3 + 720*t**2*u**2 - 612*t**2*u + 30*t**2 - 180*t*u**2 + 192*t*u - 36*t + 30*u**2 - 36*u + 9
+PASS | [n=3] P(t,u)
+
+================================================================
+G. Border matrix and moment recurrence
+================================================================
+X=diag(0,1,t). The three boundary terms come from 0, 1 and t. For j>=1, d_j is the integral moment vector minus its endpoint target.
+z_L^T N = Matrix([[0, 0, 0]])
+PASS | z_L^T N
+N z_R = Matrix([[0], [0], [0]])
+PASS | N z_R
+boundary term at 0 = Matrix([[0], [beta0*c*sigma_star/sigma0], [beta0*c*t]])
+PASS | boundary term at 0
+boundary term at 1 = Matrix([[beta1*sigma_star/sigma1], [0], [beta1*(1 - t)]])
+PASS | boundary term at 1
+boundary term at t = Matrix([[sigma0*t*(c - 1)], [sigma1*(c - 1)*(t - 1)], [0]])
+PASS | boundary term at t
+moment recurrence row 1, matrix product minus component expansion = 0
+PASS | moment recurrence row 1, matrix product minus component expansion
+recurrence row 1, moment form minus moment-difference form = 0
+PASS | recurrence row 1, moment form minus moment-difference form
+[(N+jI)d_j-jXd_prev]_0 = -beta1*sigma_star/sigma1 + c*m_jstar*sigma0*t - c*sigma0*t*t**j + j*m_j0 + m_j1*sigma_star/sigma1 - m_jstar*sigma0*t + sigma0*t*t**j
+moment recurrence row 2, matrix product minus component expansion = 0
+PASS | moment recurrence row 2, matrix product minus component expansion
+recurrence row 2, moment form minus moment-difference form = 0
+PASS | recurrence row 2, moment form minus moment-difference form
+[(N+jI)d_j-jXd_prev]_1 = c*m_j0*sigma_star/sigma0 + c*m_jstar*sigma1*t - c*m_jstar*sigma1 - c*sigma1*t*t**j + c*sigma1*t**j + j*m_j1 - j*m_prev1 - m_jstar*sigma1*t + m_jstar*sigma1 + sigma1*t*t**j - sigma1*t**j
+moment recurrence row 3, matrix product minus component expansion = 0
+PASS | moment recurrence row 3, matrix product minus component expansion
+recurrence row 3, moment form minus moment-difference form = 0
+PASS | recurrence row 3, moment form minus moment-difference form
+[(N+jI)d_j-jXd_prev]_2 = beta1*t - beta1 + c*m_j0*t + j*m_jstar - j*m_prevstar*t + j*t*t**(j - 1) - j*t**j - m_j1*t + m_j1
+
+================================================================
+H. Single-integral criterion for n=2,3
+================================================================
+c=-1, t=1/3. Compute the kernel by border recurrence and matrix inversion. The integration limits are x=5/3, y=1/3 and 1.
+mu_0 = 1/3
+PASS | mu_0
+mu_1 = 7/18
+PASS | mu_1
+mu_2 = 25/81
+PASS | mu_2
+mu_3 = 79/324
+PASS | mu_3
+mu_4 = 241/1215
+PASS | mu_4
+[n=2, c=-1, H=-112/47] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=2, c=-1, H=-112/47] Cosgrove-Dale equation, left minus right
+[n=2, c=-1, H=-112/47] det(sI-N) = s*(s**2 - 4)
+PASS | [n=2, c=-1, H=-112/47] det(sI-N)
+[n=2, c=-1, H=-112/47] ((uI-X)Y)' - NY = Matrix([[0], [0], [0]])
+PASS | [n=2, c=-1, H=-112/47] ((uI-X)Y)' - NY
+[n=2, c=-1] Y(t) = Matrix([[30276/2209], [9216/2209], [-84/47]])
+PASS | [n=2, c=-1] Y(t)
+[n=2] endpoint determinant = 0
+PASS | [n=2] endpoint determinant
+K_2(1/3,u;1/3) = 270*u/47 - 174/47
+PASS | K_2(1/3,u;1/3)
+[n=2] Y_* - v(t)^T M^(-1) v(u) = 0
+PASS | [n=2] Y_* - v(t)^T M^(-1) v(u)
+[n=2] M [K_2] = Matrix([[1], [1/3]])
+PASS | [n=2] M [K_2]
+[n=2] (I(x), I(y), I(1)) = Matrix([[-305/94], [-121/94], [-303/94]])
+PASS | [n=2] (I(x), I(y), I(1))
+[n=2] d_0 = Matrix([[0], [0], [0]])
+PASS | [n=2] d_0
+[n=2] d_1 = Matrix([[0], [0], [0]])
+PASS | [n=2] d_1
+[n=2] L(Y_0)-Y_*(0) = 0
+PASS | [n=2] L(Y_0)-Y_*(0)
+[n=3, c=-1, H=31068/11807] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=3, c=-1, H=31068/11807] Cosgrove-Dale equation, left minus right
+[n=3, c=-1, H=31068/11807] det(sI-N) = s*(s**2 - 9)
+PASS | [n=3, c=-1, H=31068/11807] det(sI-N)
+[n=3, c=-1, H=31068/11807] ((uI-X)Y)' - NY = Matrix([[0], [0], [0]])
+PASS | [n=3, c=-1, H=31068/11807] ((uI-X)Y)' - NY
+[n=3, c=-1] Y(t) = Matrix([[2157509601/139405249], [1491427161/139405249], [23301/11807]])
+PASS | [n=3, c=-1] Y(t)
+[n=3] endpoint determinant = 0
+PASS | [n=3] endpoint determinant
+K_3(1/3,u;1/3) = -302130*u**2/11807 + 309960*u/11807 - 46449/11807
+PASS | K_3(1/3,u;1/3)
+[n=3] Y_* - v(t)^T M^(-1) v(u) = 0
+PASS | [n=3] Y_* - v(t)^T M^(-1) v(u)
+[n=3] M [K_3] = Matrix([[1], [1/3], [1/9]])
+PASS | [n=3] M [K_3]
+[n=3] (I(x), I(y), I(1)) = Matrix([[-60585/47228], [-73785/47228], [-105975/47228]])
+PASS | [n=3] (I(x), I(y), I(1))
+[n=3] d_0 = Matrix([[0], [0], [0]])
+PASS | [n=3] d_0
+[n=3] d_1 = Matrix([[0], [0], [0]])
+PASS | [n=3] d_1
+[n=3] d_2 = Matrix([[0], [0], [0]])
+PASS | [n=3] d_2
+[n=3] L(Y_0)-Y_*(0) = 0
+PASS | [n=3] L(Y_0)-Y_*(0)
+
+================================================================
+I. Endpoint determinant for affine scalar data
+================================================================
+n=2, c=-1, t=1/3. H=2-2*eta gives (H,H_eta,H_etaeta)=(-2,-2,0) at eta=2.
+[n=2, c=-1, H=-2] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=2, c=-1, H=-2] Cosgrove-Dale equation, left minus right
+[n=2, c=-1, H=-2] det(sI-N) = s*(s**2 - 4)
+PASS | [n=2, c=-1, H=-2] det(sI-N)
+[n=2, c=-1, H=-2] ((uI-X)Y)' - NY = Matrix([[0], [0], [0]])
+PASS | [n=2, c=-1, H=-2] ((uI-X)Y)' - NY
+N = Matrix([[0, 0, -6], [0, 0, 3], [-1/3, 2/3, 0]])
+PASS | N
+Y(u) = Matrix([[8/3 - 3*u], [3*u/2 + 1/6], [u - 4/9]])
+PASS | Y(u)
+(I-N)y_0 = Matrix([[0], [3/2], [1/3]])
+PASS | (I-N)y_0
+endpoint determinant = 9/4
+PASS | endpoint determinant
+
+================================================================
+J. Single-integral test with a trial weight
+================================================================
+n=2, t=1/3. Use Dale scalar data from c=-1 and build the border with trial weight c=-2. The two interval integrals determine the compatible weight.
+[n=2, c=-2, H=-112/47] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=2, c=-2, H=-112/47] Cosgrove-Dale equation, left minus right
+[n=2, c=-2, H=-112/47] det(sI-N) = s*(s**2 - 4)
+PASS | [n=2, c=-2, H=-112/47] det(sI-N)
+[n=2, c=-2, H=-112/47] ((uI-X)Y)' - NY = Matrix([[0], [0], [0]])
+PASS | [n=2, c=-2, H=-112/47] ((uI-X)Y)' - NY
+[n=2, c=-2] Y(t) = Matrix([[10092/2209], [6144/2209], [-56/47]])
+PASS | [n=2, c=-2] Y(t)
+[c=-2] endpoint determinant = 0
+PASS | [c=-2] endpoint determinant
+Y(u) = Matrix([[17400/2209 - 21924*u/2209], [3456*u/2209 + 4992/2209], [180*u/47 - 116/47]])
+PASS | Y(u)
+d = Matrix([[-116/47], [64/47], [1]])
+PASS | d
+m_0 = Matrix([[-7308/2209], [1152/2209], [60/47]])
+PASS | m_0
+m_1 = Matrix([[-696/2209], [2688/2209], [44/141]])
+PASS | m_1
+(d_0,d_1) = Matrix([[-1856/2209, -696/2209], [-1856/2209, -320/2209], [13/47, -1/47]])
+PASS | (d_0,d_1)
+N d_0 = Matrix([[0], [0], [0]])
+PASS | N d_0
+(N+I)d_1 = Matrix([[0], [-1856/2209], [13/141]])
+PASS | (N+I)d_1
+(d_0)_0 = -1856/2209
+PASS | (d_0)_0
+integral_t^1 Yhat_0 = -11136/2209
+PASS | integral_t^1 Yhat_0
+Yhat_*(0) - integral_0^t Yhat_0 = 11136/2209
+PASS | Yhat_*(0) - integral_0^t Yhat_0
+c = -1
+PASS | c
+
+================================================================
+K. Third derivative at an exceptional point
+================================================================
+n=2, c=-20/7, t=1/3, eta=2. Compare the Dale and affine solutions through the third derivative.
+[n=2, c=-20/7, H=-1] Cosgrove-Dale equation, left minus right = 0
+PASS | [n=2, c=-20/7, H=-1] Cosgrove-Dale equation, left minus right
+[n=2, c=-20/7, H=-1] det(sI-N) = s*(s**2 - 4)
+PASS | [n=2, c=-20/7, H=-1] det(sI-N)
+[n=2, c=-20/7, H=-1] ((uI-X)Y)' - NY = Matrix([[0], [0], [0]])
+PASS | [n=2, c=-20/7, H=-1] ((uI-X)Y)' - NY
+[n=2, c=-20/7] Y(t) = Matrix([[49/36], [49/36], [-7/18]])
+PASS | [n=2, c=-20/7] Y(t)
+[c=-20/7] endpoint determinant = 0
+PASS | [c=-20/7] endpoint determinant
+M = Matrix([[-2/7, 2/7], [2/7, 2/7]])
+PASS | M
+M^(-1) = Matrix([[-7/4, 7/4], [7/4, 7/4]])
+PASS | M^(-1)
+K(0,1) = 0
+PASS | K(0,1)
+Y(u) = Matrix([[49/24 - 49*u/24], [49*u/12], [7*u/3 - 7/6]])
+PASS | Y(u)
+L(Y_0) = -7/6
+PASS | L(Y_0)
+L(Y_0)-Y_*(0) = 0
+PASS | L(Y_0)-Y_*(0)
+D_tilde_(n-1)(1/3) = 0
+PASS | D_tilde_(n-1)(1/3)
+(H,H_eta,H_etaeta,H_etaetaeta)(2) = (-1, -5/3, 0, -35/54)
+PASS | (H,H_eta,H_etaeta,H_etaetaeta)(2)
+H_aff'''(2) = 0
+PASS | H_aff'''(2)
+CD[H_aff] = 0
+PASS | CD[H_aff]
+(H_aff,H_aff',H_aff'')(2) = (-1, -5/3, 0)
+PASS | (H_aff,H_aff',H_aff'')(2)
+H_Dale,etaetaeta(2) = -35/54
+PASS | H_Dale,etaetaeta(2)
+
+================================================================
+L. Counts and interlacing of poles and exceptional points
+================================================================
+c=-1, n=1,2,3,4. Isolate all roots of D (poles t_i) and D_tilde (exceptional points s_i) in (0,1). Equal interval bounds give an exact rational root.
+[n=1] e D - (-1)^(n-1) D_tilde = 0
+PASS | [n=1] e D - (-1)^(n-1) D_tilde
+PASS | n=1: simple roots in (0,1), counts 1 and 0
+[n=1] (pole count, exceptional point count) = (1, 0)
+[n=1] D = 1 - 2*t
+[n=1] D_tilde = 1
+[n=1] isolating intervals for poles t_i = [(1/2, 1/2)]
+[n=1] isolating intervals for exceptional points s_i = []
+[n=2] e D - (-1)^(n-1) D_tilde = 0
+PASS | [n=2] e D - (-1)^(n-1) D_tilde
+PASS | n=2: simple roots in (0,1), counts 2 and 1
+PASS | n=2: each exceptional root lies between successive poles
+[n=2] (pole count, exceptional point count) = (2, 1)
+[n=2] D = (4*t**4 - 8*t**3 + 12*t**2 - 8*t + 1)/12
+[n=2] D_tilde = (2*t - 1)*(2*t**2 - 2*t - 1)/6
+[n=2] isolating intervals for poles t_i = [(25744/161531, 25795/161851), (136056/161851, 135787/161531)]
+[n=2] isolating intervals for exceptional points s_i = [(1/2, 1/2)]
+[n=3] e D - (-1)^(n-1) D_tilde = 0
+PASS | [n=3] e D - (-1)^(n-1) D_tilde
+PASS | n=3: simple roots in (0,1), counts 3 and 2
+PASS | n=3: each exceptional root lies between successive poles
+[n=3] (pole count, exceptional point count) = (3, 2)
+[n=3] D = -(2*t - 1)*(4*t**8 - 16*t**7 + 64*t**6 - 136*t**5 + 148*t**4 - 88*t**3 + 40*t**2 - 16*t + 1)/2160
+[n=3] D_tilde = (12*t**8 - 48*t**7 + 40*t**6 + 48*t**5 - 120*t**4 + 104*t**3 - 36*t**2 + 1)/720
+[n=3] isolating intervals for poles t_i = [(5745/77309, 24344/327591), (1/2, 1/2), (303247/327591, 71564/77309)]
+[n=3] isolating intervals for exceptional points s_i = [(29701/122757, 49409/204212), (154803/204212, 93056/122757)]
+[n=4] e D - (-1)^(n-1) D_tilde = 0
+PASS | [n=4] e D - (-1)^(n-1) D_tilde
+PASS | n=4: simple roots in (0,1), counts 4 and 3
+PASS | n=4: each exceptional root lies between successive poles
+[n=4] (pole count, exceptional point count) = (4, 3)
+[n=4] D = (16*t**16 - 128*t**15 + 960*t**14 - 4480*t**13 + 12960*t**12 - 25344*t**11 + 37632*t**10 - 47360*t**9 + 51480*t**8 - 44960*t**7 + 29232*t**6 - 13536*t**5 + 4440*t**4 - 1120*t**3 + 240*t**2 - 32*t + 1)/6048000
+[n=4] D_tilde = (2*t - 1)*(16*t**14 - 112*t**13 + 184*t**12 + 352*t**11 - 2224*t**10 + 5224*t**9 - 7068*t**8 + 5376*t**7 - 1572*t**6 - 836*t**5 + 1034*t**4 - 488*t**3 + 116*t**2 - 2*t - 1)/1512000
+[n=4] isolating intervals for poles t_i = [(13603/319937, 14190/333743), (66750/214787, 64973/209069), (144096/209069, 148037/214787), (319553/333743, 306334/319937)]
+[n=4] isolating intervals for exceptional points s_i = [(21529/153747, 13346/95309), (1/2, 1/2), (81963/95309, 132218/153747)]
+
+================================================================
+M. Kernel, Vein and Yamazaki-Hori representations
+================================================================
+x=5/3, y=1/3, p=3/5, q=4/5, n=1,2,3,4. Compare G_R, G_I and F at h=0 (Vein), h=1 (Yamazaki-Hori) and h=2/5.
+F_0(z) = z
+PASS | F_0(z)
+F_1(z) = z**3/3 - z
+PASS | F_1(z)
+F_2(z) = z**5/5 - 2*z**3/3 + z
+PASS | F_2(z)
+F_3(z) = z**7/7 - 3*z**5/5 + z**3 - z
+PASS | F_3(z)
+[n=1] B_0 - p^2 ell V M V^T = Matrix([[0]])
+PASS | [n=1] B_0 - p^2 ell V M V^T
+[n=1] G_R_K - G_R_Vein = 0
+PASS | [n=1] G_R_K - G_R_Vein
+[n=1] G_R_Vein - G_R_Hori = 0
+PASS | [n=1] G_R_Vein - G_R_Hori
+[n=1] G_R/det(B_1) = 225/16
+PASS | [n=1] G_R/det(B_1)
+[n=1] G_R_(h=2/5) - G_R_(h=0) = 0
+PASS | [n=1] G_R_(h=2/5) - G_R_(h=0)
+[n=1] G_I_K - G_I_Vein = 0
+PASS | [n=1] G_I_K - G_I_Vein
+[n=1] G_I_Vein - G_I_Hori = 0
+PASS | [n=1] G_I_Vein - G_I_Hori
+[n=1] G_I/det(B_1) = -15/4
+PASS | [n=1] G_I/det(B_1)
+[n=1] G_I_(h=2/5) - G_I_(h=0) = 0
+PASS | [n=1] G_I_(h=2/5) - G_I_(h=0)
+[n=1] F_K - F_Vein = 0
+PASS | [n=1] F_K - F_Vein
+[n=1] F_Vein - F_Hori = 0
+PASS | [n=1] F_Vein - F_Hori
+[n=1] F/det(B_1) = 225/16
+PASS | [n=1] F/det(B_1)
+[n=1] F_(h=2/5) - F_(h=0) = 0
+PASS | [n=1] F_(h=2/5) - F_(h=0)
+[n=2] B_0 - p^2 ell V M V^T = Matrix([[0, 0], [0, 0]])
+PASS | [n=2] B_0 - p^2 ell V M V^T
+[n=2] G_R_K - G_R_Vein = 0
+PASS | [n=2] G_R_K - G_R_Vein
+[n=2] G_R_Vein - G_R_Hori = 0
+PASS | [n=2] G_R_Vein - G_R_Hori
+[n=2] G_R/det(B_1) = -28125/30656
+PASS | [n=2] G_R/det(B_1)
+[n=2] G_R_(h=2/5) - G_R_(h=0) = 0
+PASS | [n=2] G_R_(h=2/5) - G_R_(h=0)
+[n=2] G_I_K - G_I_Vein = 0
+PASS | [n=2] G_I_K - G_I_Vein
+[n=2] G_I_Vein - G_I_Hori = 0
+PASS | [n=2] G_I_Vein - G_I_Hori
+[n=2] G_I/det(B_1) = 4215/7664
+PASS | [n=2] G_I/det(B_1)
+[n=2] G_I_(h=2/5) - G_I_(h=0) = 0
+PASS | [n=2] G_I_(h=2/5) - G_I_(h=0)
+[n=2] F_K - F_Vein = 0
+PASS | [n=2] F_K - F_Vein
+[n=2] F_Vein - F_Hori = 0
+PASS | [n=2] F_Vein - F_Hori
+[n=2] F/det(B_1) = -51525/30656
+PASS | [n=2] F/det(B_1)
+[n=2] F_(h=2/5) - F_(h=0) = 0
+PASS | [n=2] F_(h=2/5) - F_(h=0)
+[n=3] B_0 - p^2 ell V M V^T = Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])
+PASS | [n=3] B_0 - p^2 ell V M V^T
+[n=3] G_R_K - G_R_Vein = 0
+PASS | [n=3] G_R_K - G_R_Vein
+[n=3] G_R_Vein - G_R_Hori = 0
+PASS | [n=3] G_R_Vein - G_R_Hori
+[n=3] G_R/det(B_1) = -1157625/3035392
+PASS | [n=3] G_R/det(B_1)
+[n=3] G_R_(h=2/5) - G_R_(h=0) = 0
+PASS | [n=3] G_R_(h=2/5) - G_R_(h=0)
+[n=3] G_I_K - G_I_Vein = 0
+PASS | [n=3] G_I_K - G_I_Vein
+[n=3] G_I_Vein - G_I_Hori = 0
+PASS | [n=3] G_I_Vein - G_I_Hori
+[n=3] G_I/det(B_1) = 963315/758848
+PASS | [n=3] G_I/det(B_1)
+[n=3] G_I_(h=2/5) - G_I_(h=0) = 0
+PASS | [n=3] G_I_(h=2/5) - G_I_(h=0)
+[n=3] F_K - F_Vein = 0
+PASS | [n=3] F_K - F_Vein
+[n=3] F_Vein - F_Hori = 0
+PASS | [n=3] F_Vein - F_Hori
+[n=3] F/det(B_1) = -5817825/3035392
+PASS | [n=3] F/det(B_1)
+[n=3] F_(h=2/5) - F_(h=0) = 0
+PASS | [n=3] F_(h=2/5) - F_(h=0)
+[n=4] B_0 - p^2 ell V M V^T = Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+PASS | [n=4] B_0 - p^2 ell V M V^T
+[n=4] G_R_K - G_R_Vein = 0
+PASS | [n=4] G_R_K - G_R_Vein
+[n=4] G_R_Vein - G_R_Hori = 0
+PASS | [n=4] G_R_Vein - G_R_Hori
+[n=4] G_R/det(B_1) = 2101629825/2163364352
+PASS | [n=4] G_R/det(B_1)
+[n=4] G_R_(h=2/5) - G_R_(h=0) = 0
+PASS | [n=4] G_R_(h=2/5) - G_R_(h=0)
+[n=4] G_I_K - G_I_Vein = 0
+PASS | [n=4] G_I_K - G_I_Vein
+[n=4] G_I_Vein - G_I_Hori = 0
+PASS | [n=4] G_I_Vein - G_I_Hori
+[n=4] G_I/det(B_1) = -1267977675/540841088
+PASS | [n=4] G_I/det(B_1)
+[n=4] G_I_(h=2/5) - G_I_(h=0) = 0
+PASS | [n=4] G_I_(h=2/5) - G_I_(h=0)
+[n=4] F_K - F_Vein = 0
+PASS | [n=4] F_K - F_Vein
+[n=4] F_Vein - F_Hori = 0
+PASS | [n=4] F_Vein - F_Hori
+[n=4] F/det(B_1) = 4513955625/2163364352
+PASS | [n=4] F/det(B_1)
+[n=4] F_(h=2/5) - F_(h=0) = 0
+PASS | [n=4] F_(h=2/5) - F_(h=0)
+
+================================================================
+N. Complex potentials from three integrals
+================================================================
+x=5/3, y=1/3, p=q=1/sqrt(2), c=-1. Evaluate xi_2 and xi_3 from I(x), I(y) and I(1). In the output values, I is the imaginary unit.
+xi_2 = sqrt(2)*(305 - 121*I)/606
+PASS | xi_2
+xi_3 = sqrt(2)*(4039 - 4919*I)/14130
+
+================================================================
+O. Ernst equation for the Tomimatsu-Sato and Kerr potentials
+================================================================
+Real x, y, p, q with p^2+q^2=1. Check the numerator and denominator for n=2, then the real and imaginary parts of the equation after clearing denominators. The Kerr check uses n=1.
+6 p Q_2(x) - Ra + Sb = 0
+PASS | 6 p Q_2(x) - Ra + Sb
+6 q Q_2(y) - Rb - Sa = 0
+PASS | 6 q Q_2(y) - Rb - Sa
+3 Q_2(1) - a^2 - b^2 = 0
+PASS | 3 Q_2(1) - a^2 - b^2
+D_2[p Q_2(x)-i q Q_2(y)] - N_2 Q_2(1) = 0
+PASS | D_2[p Q_2(x)-i q Q_2(y)] - N_2 Q_2(1)
+T_2 = p**4*(x**2 - 1)**4 + p**2*q**2*(x**2 - 1)*(y**2 - 1)*(4*(x**2 - 1)**2 - (6*x**2 - 6)*(y**2 - 1) + 4*(y**2 - 1)**2) + q**4*(y**2 - 1)**4
+PASS | T_2
+T_2 - M_1 Omega - 3 p^2 q^2 alpha_x alpha_y delta^2 = 0
+PASS | T_2 - M_1 Omega - 3 p^2 q^2 alpha_x alpha_y delta^2
+D_2^2 d_x xi_2 - Psi_x = 0
+PASS | D_2^2 d_x xi_2 - Psi_x
+D_2^2 d_y xi_2 - Psi_y = 0
+PASS | D_2^2 d_y xi_2 - Psi_y
+Im(Psi_x) = 0
+PASS | Im(Psi_x)
+Re(Psi_y) = 0
+PASS | Re(Psi_y)
+Im(Psi_x) - expanded bracket = 0
+PASS | Im(Psi_x) - expanded bracket
+Re(Psi_y) - expanded bracket = 0
+PASS | Re(Psi_y) - expanded bracket
+Re(Psi_x) = 2*p*(p**2*(x**2 - 1)**3 + 3*q**2*(x**2 - y**2)*(y**2 - 1)**2 + q**2*(y**2 - 1)**3)
+PASS | Re(Psi_x)
+Im(Psi_y) = 2*q*(p**2*(x**2 - 1)**3 - 3*p**2*(x**2 - 1)**2*(x**2 - y**2) + q**2*(y**2 - 1)**3)
+PASS | Im(Psi_y)
+(Phi_x)_x - 6x M_2 = 0
+PASS | (Phi_x)_x - 6x M_2
+(Phi_y)_y - 6y M_2 = 0
+PASS | (Phi_y)_y - 6y M_2
+M_1 Omega - M_2^2 = p**2*q**2*(x**2 - 1)*(x**2 - y**2)**2*(y**2 - 1)
+PASS | M_1 Omega - M_2^2
+Re(L_2)/8 - expanded terms = 0
+PASS | Re(L_2)/8 - expanded terms
+Re(L_2)/8 - collected terms = 0
+PASS | Re(L_2)/8 - collected terms
+Re(L_2) = (p**2*(x**2 - 1)**3 + q**2*(y**2 - 1)**3)*(8*p**2*x**4 + 8*q**2*y**4 - 8)
+PASS | Re(L_2)
+Im(L_2) - expanded terms = 0
+PASS | Im(L_2) - expanded terms
+Im(L_2) - collected terms = 0
+PASS | Im(L_2) - collected terms
+Im(L_2) = 16*p*q*x*y*(x**2 - y**2)*(p**2*(x**2 - 1)**3 + q**2*(y**2 - 1)**3)
+PASS | Im(L_2)
+Im(J_2) = 0
+PASS | Im(J_2)
+J_2/4 - expanded squares = 0
+PASS | J_2/4 - expanded squares
+J_2/4 - collected terms = 0
+PASS | J_2/4 - collected terms
+J_2 = (4*p**2*(x**2 - 1)**3 + 4*q**2*(y**2 - 1)**3)*(3*p**2*q**2*(x**2 - 1)*(x**2 - y**2)**2*(y**2 - 1) + (p**2*(x**2 - 1) + q**2*(y**2 - 1))*(p**2*(x**2 - 1)**3 + q**2*(y**2 - 1)**3))
+PASS | J_2
+Re(T_2 L_2 - 2 conj(N_2) J_2) = 0
+PASS | Re(T_2 L_2 - 2 conj(N_2) J_2)
+Im(T_2 L_2 - 2 conj(N_2) J_2) = 0
+PASS | Im(T_2 L_2 - 2 conj(N_2) J_2)
+Ernst[xi_1] = 0
+PASS | Ernst[xi_1]
+
+================================================================
+P. Static Ernst potential
+================================================================
+p=1, q=0, n=1,2,3,4. Evaluate P_- and P_+ at the endpoint x=1, then form E=P_-/P_+ and its logarithmic derivative.
+[n=1] (1-t)A = 1
+PASS | [n=1] (1-t)A
+[n=1] integral_0^1 k = 1
+PASS | [n=1] integral_0^1 k
+[n=1] P_-(x) = x - 1
+[n=1] P_+(x) = x + 1
+[n=1] P_-(-x) + P_+(x) = 0
+PASS | [n=1] P_-(-x) + P_+(x)
+[n=1] lim P_-(x)/(x-1)^n = 1
+PASS | [n=1] lim P_-(x)/(x-1)^n
+[n=1] P_+(1) = 2
+PASS | [n=1] P_+(1)
+[n=1] P_-(x)/P_+(x) = (x - 1)/(x + 1)
+PASS | [n=1] P_-(x)/P_+(x)
+[n=1] (x^2-1) d_x log(E) = 2
+PASS | [n=1] (x^2-1) d_x log(E)
+[n=2] (1-t)A = 4
+PASS | [n=2] (1-t)A
+[n=2] integral_0^1 k = 1
+PASS | [n=2] integral_0^1 k
+[n=2] P_-(x) = 2*x*(x - 1)**2
+[n=2] P_+(x) = 2*x*(x + 1)**2
+[n=2] P_-(-x) + P_+(x) = 0
+PASS | [n=2] P_-(-x) + P_+(x)
+[n=2] lim P_-(x)/(x-1)^n = 2
+PASS | [n=2] lim P_-(x)/(x-1)^n
+[n=2] P_+(1) = 8
+PASS | [n=2] P_+(1)
+[n=2] P_-(x)/P_+(x) = (x - 1)**2/(x + 1)**2
+PASS | [n=2] P_-(x)/P_+(x)
+[n=2] (x^2-1) d_x log(E) = 4
+PASS | [n=2] (x^2-1) d_x log(E)
+[n=3] (1-t)A = 9
+PASS | [n=3] (1-t)A
+[n=3] integral_0^1 k = 1
+PASS | [n=3] integral_0^1 k
+[n=3] P_-(x) = (x - 1)**3*(3*x**2 + 1)
+[n=3] P_+(x) = (x + 1)**3*(3*x**2 + 1)
+[n=3] P_-(-x) + P_+(x) = 0
+PASS | [n=3] P_-(-x) + P_+(x)
+[n=3] lim P_-(x)/(x-1)^n = 4
+PASS | [n=3] lim P_-(x)/(x-1)^n
+[n=3] P_+(1) = 32
+PASS | [n=3] P_+(1)
+[n=3] P_-(x)/P_+(x) = (x - 1)**3/(x + 1)**3
+PASS | [n=3] P_-(x)/P_+(x)
+[n=3] (x^2-1) d_x log(E) = 6
+PASS | [n=3] (x^2-1) d_x log(E)
+[n=4] (1-t)A = 16
+PASS | [n=4] (1-t)A
+[n=4] integral_0^1 k = 1
+PASS | [n=4] integral_0^1 k
+[n=4] P_-(x) = 4*x*(x - 1)**4*(x**2 + 1)
+[n=4] P_+(x) = 4*x*(x + 1)**4*(x**2 + 1)
+[n=4] P_-(-x) + P_+(x) = 0
+PASS | [n=4] P_-(-x) + P_+(x)
+[n=4] lim P_-(x)/(x-1)^n = 8
+PASS | [n=4] lim P_-(x)/(x-1)^n
+[n=4] P_+(1) = 128
+PASS | [n=4] P_+(1)
+[n=4] P_-(x)/P_+(x) = (x - 1)**4/(x + 1)**4
+PASS | [n=4] P_-(x)/P_+(x)
+[n=4] (x^2-1) d_x log(E) = 8
+PASS | [n=4] (x^2-1) d_x log(E)
+
+SUMMARY | PASS=370; FAIL_OR_ERROR=0
+OVERALL PASS
